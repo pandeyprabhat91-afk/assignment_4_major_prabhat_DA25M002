@@ -1,14 +1,12 @@
-Here is the link‑free, repository‑specific README populated entirely from the attached assignment, ready to paste into the repo README.md without any URLs or external references.
 
 # DA5401 Assignment 4 — GMM‑Based Synthetic Sampling for Imbalanced Data
-
+###  Maj Prabhat Pandey, Roll No: DA25M002,
+- Topic: GMM‑based synthetic sampling for fraud detection under extreme imbalance, with operational emphasis on improving recall while managing precision trade‑offs.
 ### Overview
 This repository contains a complete, notebook‑driven workflow for handling extreme class imbalance in credit‑card fraud detection using Gaussian Mixture Model (GMM)–based synthetic sampling and rigorous evaluation against a stratified hold‑out set that preserves real‑world skew.
 The pipeline includes baseline modeling, AIC/BIC‑guided GMM component selection, mixture‑aware synthetic minority generation, a compact training variant via clustering‑based undersampling, PCA visualization of learned fraud patterns, and side‑by‑side metrics comparison focused on the minority class.
 
-### Author and course
-- Name: Maj Prabhat Pandey, Roll No: DA25M002, DA5401 Assignment 4 at IIT Madras.
-- Topic: GMM‑based synthetic sampling for fraud detection under extreme imbalance, with operational emphasis on improving recall while managing precision trade‑offs.
+
 
 ### Problem and objective
 - Problem: Fraud detection on highly imbalanced data where fraudulent transactions are a tiny minority relative to normal transactions, making naïve accuracy unreliable and encouraging majority‑class bias in classifiers.
